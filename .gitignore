@@ -1,0 +1,14 @@
+# Ignore all private keys
+private-keys/
+
+# Common private key file names
+*.pem
+*.key
+*.der
+*.p12
+*.crt
+
+# Just in case: ignore backup files
+*~
+*.bak
+*.swp
